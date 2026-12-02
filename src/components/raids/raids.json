@@ -7,6 +7,14 @@
       "event": "Ar’Vran Fest",
       "venue": "Le Gentieg",
       "location": "Janzé, France"
+    },
+    {
+      "id": 44,
+      "link": "https://rvbang.de/en/",
+      "date": "15 - 17 July 2027",
+      "event": "RVBANG Festival 2027",
+      "venue": "Messegelände Balingen",
+      "location": "Balingen, Germany"
     }
   ]
 }
